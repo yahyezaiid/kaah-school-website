@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaah school</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- font cd -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+
+
+    <!-- navigations -->
+     <!-- <header class="flex items-center gap-50 p-6">
+        <div class="flex items-center">
+            <img class="w-20" src="images/kaah logo.png" alt="">
+            <h1 class="font-bold"><span class="text-yellow-500  ">KAAH</span>SCHOOL</h1>
+        </div>
+        <nav class="flex gap-4 text-green-500 font-medium">
+            <a class="hover:text-yellow-500" href="Home">Home</a>
+            <a class="hover:text-yellow-500" href="About us">About us</a>
+            <a class="hover:text-yellow-500" href="Courses">Courses</a>
+            <a class="hover:text-yellow-500" href="teacher">Teachers</a>
+            <a class="hover:text-yellow-500" href="Managers">Managers</a>
+            <a class="hover:text-yellow-500" href="contact">Contact</a>
+        </nav>
+        <div class="flex gap-3">
+            <button class="bg-yellow-600 text-white font-bold p-2 rounded-lg pl-5 pr-5">Loging</button>
+            <button class="bg-yellow-600 text-white font-bold p-2 rounded-lg pl-5 pr-5">singup</button>
+        </div>
+     </header> -->
+
+     <header class="flex items-center justify-between flex-wrap p-4 bg-white ">
+  <!-- Logo and Name -->
+  <div class="flex items-center space-x-3">
+    <img class="w-14 sm:w-16 md:w-20" src="images/kaah logo.png" alt="Kaah School Logo">
+    <h1 class="font-bold text-xl sm:text-2xl">
+      <span class="text-yellow-500">KAAH</span><span class="text-green-600">SCHOOL</span>
+    </h1>
+  </div>
+
+  <!-- Hamburger Menu (visible on mobile) -->
+  <button id="menu-btn" class="block md:hidden focus:outline-none">
+  <div class="space-y-1.5">
+    <span class="block w-8 h-0.5 bg-green-600"></span>
+    <span class="block w-8 h-0.5 bg-green-600"></span>
+    <span class="block w-8 h-0.5 bg-green-600"></span>
+  </div>
+</button>
+
+
+  <!-- Navigation Links -->
+  <nav id="menu" class="hidden w-full md:flex md:w-auto flex-col md:flex-row gap-4 mt-4 md:mt-0 text-green-600 font-medium">
+    <a class="hover:text-yellow-500" href="#home">Home</a>
+    <a class="hover:text-yellow-500" href="#about">About Us</a>
+    <a class="hover:text-yellow-500" href="#courses">Courses</a>
+    <a class="hover:text-yellow-500" href="#teachers">Teachers</a>
+    <a class="hover:text-yellow-500" href="#managers">Managers</a>
+    <a class="hover:text-yellow-500" href="#contact">Contact</a>
+  </nav>
+
+  <!-- Buttons -->
+  <div class="hidden md:flex gap-3">
+    <button class="bg-yellow-600 text-white font-bold py-2 px-5 rounded-lg hover:bg-yellow-700">Login</button>
+    <button class="bg-yellow-600 text-white font-bold py-2 px-5 rounded-lg hover:bg-yellow-700">Signup</button>
+  </div>
+</header>
+
+<!-- JavaScript for Hamburger Toggle -->
+<script>
+  const menuBtn = document.getElementById('menu-btn');
+  const menu = document.getElementById('menu');
+
+  menuBtn.addEventListener('click', () => {
+    menu.classList.toggle('hidden');
+  });
+</script>
+
+
+
+<!-- home  -->
+    <!-- <div class="md:flex flex-reverse gap-69   p-20">
+        <div class="p-4">
+            <h1 class="font-bold text-4xl w-80"><span class="text-yellow-600">KAAH</span> primary and secondary school</h1>
+            <p class="w-80 font-normal mt-3">Waxaan nahay iskuul hormuud ah oo bixiya waxbarasho tayo leh, macallimiin khibrad leh, iyo degaan barasho ammaan ah.</p>
+            <div class="p-5">
+            <button class="bg-yellow-600 text-white font-bold py-2 px-5 rounded-lg hover:bg-yellow-700 ">More informatio</button>
+        </div>
+        </div>
+        <img class="w-[600px] h-[400px] rounded-2xl -mt-20" src="images/student_Home.jpg" alt="">
+    </div> -->
+
+    <div class="flex flex-col-reverse md:flex-row items-center justify-between gap-10 px-6 md:px-16 lg:px-20 py-10 bg-white">
+  <!-- Left Text Section -->
+  <div class="text-center md:text-left md:w-1/2 p-4">
+    <h1 class="font-bold text-3xl sm:text-4xl lg:text-5xl leading-snug">
+      <span class="text-yellow-600">KAAH</span> Primary and Secondary School
+    </h1>
+    <p class="mt-4 text-gray-700 text-base sm:text-lg leading-relaxed">
+      Waxaan nahay iskuul hormuud ah oo bixiya waxbarasho tayo leh, 
+      macallimiin khibrad leh, iyo degaan barasho ammaan ah.
+    </p>
+    <div class="mt-6">
+      <button class="bg-yellow-600 text-white font-bold py-2 px-6 rounded-lg hover:bg-yellow-700 transition duration-300">
+        More Information
+      </button>
+    </div>
+  </div>
+
+  <!-- Right Image Section -->
+  <div class="md:w-1/2 flex justify-center">
+    <img class="w-full max-w-md h-auto rounded-2xl shadow-md" src="images/student_Home.jpg" alt="Kaah School Students">
+  </div>
+</div>
+
+
+
+<!-- How It Works?  -->
+ 
+ <!-- <div class="p-20">
+    <h1 class="font-bold ml-96 text-3xl">How It Works?</h1>
+
+    <div class="flex gap-9 text-center p-15">
+        <div class="w-67 shadow-2xl bg-yellow-100 rounded-4xl p-10 items-center">
+            <i  class="fa-solid fa-chalkboard text-5xl "></i>
+            <h1 class="font-bold text-2xl">Get Started</h1>
+            <p>loremdf bsdfi cidnicnineinf nceiidnein cienvicn</p>
+        </div>
+
+        <div class="w-67 shadow-2xl bg-yellow-100 rounded-4xl p-10 items-center">
+            <i  class="fa-solid fa-chalkboard text-5xl "></i>
+            <h1 class="font-bold text-2xl">Get Started</h1>
+            <p>loremdf bsdfi cidnicnineinf nceiidnein cienvicn</p>
+        </div>
+
+        <div class="w-67 shadow-2xl bg-yellow-100 rounded-4xl p-10 items-center">
+            <i  class="fa-solid fa-chalkboard text-5xl"></i>
+            <h1 class="font-bold text-2xl">Get Started</h1>
+            <p>loremdf bsdfi cidnicnineinf nceiidnein cienvicn</p>
+        </div>
+    </div>
+ </div> -->
+
+ <section class="px-6 md:px-16 lg:px-24 py-16 bg-white">
+  <!-- Title -->
+  <h1 class="font-bold text-3xl text-center mb-12 text-gray-800">
+    How It Works?
+  </h1>
+
+  <!-- Cards Container -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 text-center">
+    <!-- Card 1 -->
+    <div class="bg-yellow-100 shadow-xl rounded-3xl p-10 flex flex-col items-center hover:scale-105 transition-transform duration-300">
+      <i class="fa-solid fa-chalkboard text-5xl text-yellow-600 mb-4"></i>
+      <h2 class="font-bold text-2xl mb-2 text-gray-800">Get Started</h2>
+      <p class="text-gray-700">Waxaad si fudud u bilaabi kartaa adigoo iska diiwaangelinaya oo raacaya tilmaamaha fudud ee aan bixino.</p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-yellow-100 shadow-xl rounded-3xl p-10 flex flex-col items-center hover:scale-105 transition-transform duration-300">
+      <i class="fa-solid fa-book-open text-5xl text-yellow-600 mb-4"></i>
+      <h2 class="font-bold text-2xl mb-2 text-gray-800">Learn & Practice</h2>
+      <p class="text-gray-700">Ku tababar casharro tayo leh iyo macallimiin khibrad leh si aad u barato si waxtar leh.</p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-yellow-100 shadow-xl rounded-3xl p-10 flex flex-col items-center hover:scale-105 transition-transform duration-300">
+      <i class="fa-solid fa-graduation-cap text-5xl text-yellow-600 mb-4"></i>
+      <h2 class="font-bold text-2xl mb-2 text-gray-800">Achieve Success</h2>
+      <p class="text-gray-700">Gaadh guul adigoo helaya aqoon iyo xirfado kaa caawin doona mustaqbalkaaga.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- about us -->
+ <!-- <section id="about">
+  <div class="flex gap-20 p-20">
+    <div>
+      <img class="w-90 rounded-2xl" src="images/about.jpg" alt="">
+    </div>
+    <div class="w-90">
+      <h1 class="font-bold ">Do you want to join <br>  any course?</h1>
+      <p>If you want to determind to make sure your online courses for your personal skill development, so never be late, justjoin now here.
+          we are really very friendly and serious about your 
+            career dcvelopment.</p>
+            <button class="bg-yellow-600 text-white font-bold py-2 px-6 mt-5 rounded-lg hover:bg-yellow-700 transition duration-300">
+        More Information
+      </button>
+    </div>
+  </div>
+ </section> -->
+
+ <section id="about" class="bg-white px-6 md:px-16 lg:px-24 py-16">
+  <div class="flex flex-col md:flex-row items-center gap-10 md:gap-20">
+    
+    <!-- Left Image -->
+    <div class="w-full md:w-1/2 flex justify-center">
+      <img class="w-full max-w-md rounded-2xl shadow-lg" src="images/about.jpg" alt="About Kaah School">
+    </div>
+    
+    <!-- Right Text -->
+    <div class="w-full md:w-1/2 text-center md:text-left">
+      <h1 class="font-bold text-2xl sm:text-3xl lg:text-4xl text-gray-800 mb-4 leading-snug">
+        Do you want to join <br> any course?
+      </h1>
+      <p class="text-gray-700 text-base sm:text-lg leading-relaxed">
+        Kaah Primary and Secondary School waa iskuul hormuud ah oo bixiya waxbarasho tayo sare leh, macallimiin khibrad iyo xirfad leh, iyo jawiga barasho ee ammaan ah oo dhiirrigeliya guusha ardayda.
+
+        Waxaan rumeysanahay in aqoontu ay tahay furaha nolosha, sidaas awgeed waxaan u heellan nahay in aan arday kasta ka caawinno inuu gaaro kartidiisa buuxda.
+        Kaah School waa goob lagu dhiso aqoon, anshax, iyo himilo mustaqbal wacan leh.
+         Haddii aad rabto in aad kor u qaaddo xirfadahaaga iyo mustaqbalkaaga, ha sugin — ku soo biir Kaah School maanta!</p>p
+      <button class="bg-yellow-600 text-white font-bold py-2 px-6 mt-6 rounded-lg hover:bg-yellow-700 transition duration-300">
+        More Information
+      </button>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- Courses Section -->
+<section id="courses" class="bg-white px-6 md:px-16 lg:px-24 py-16">
+  <!-- Section Title -->
+  <h1 class="font-bold text-3xl text-center text-gray-800 mb-12">
+    Our Courses
+  </h1>
+
+  <!-- Course Cards Grid -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+    <!-- Single Course Card -->
+    <div class="bg-yellow-50 rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition-transform duration-300">
+      <img class="w-full h-56 object-cover" src="images/Simple Neon Stand Up Comedy Show Youtube Thumbnail.png" alt="Af-Soomaali Course">
+      <div class="p-6">
+        <!-- Course Title & Rating -->
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="font-bold text-xl text-gray-800">Af-Soomaali</h2>
+          <div class="text-yellow-500 text-sm">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+        </div>
+
+        <!-- Price -->
+        <h3 class="font-semibold text-yellow-600 text-lg mb-4">$96</h3>
+        <hr class="border-gray-300 mb-4">
+        <!-- Course Info -->
+        <div class="flex items-center justify-between text-gray-700 text-sm">
+          <p><i class="fa-regular fa-clock mr-1"></i> 22hr 30min</p>
+          <p><i class="fa-solid fa-book mr-1"></i> 34 Courses</p>
+          <p><i class="fa-solid fa-user mr-1"></i> 250 Sales</p>
+        </div>
+      </div>
+    </div>
+
+     <div class="bg-yellow-50 rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition-transform duration-300">
+      <img class="w-full h-56 object-cover" src="images/Modern Daily Podcast YouTube Thumbnail.png" alt="Af-Soomaali Course">
+      <div class="p-6">
+        <!-- Course Title & Rating -->
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="font-bold text-xl text-gray-800">English</h2>
+          <div class="text-yellow-500 text-sm">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+        </div>
+
+        <!-- Price -->
+        <h3 class="font-semibold text-yellow-600 text-lg mb-4">$9.55</h3>
+        <hr class="border-gray-300 mb-4">
+
+        <!-- Course Info -->
+        <div class="flex items-center justify-between text-gray-700 text-sm">
+          <p><i class="fa-regular fa-clock mr-1"></i> 22hr 30min</p>
+          <p><i class="fa-solid fa-book mr-1"></i> 34 Courses</p>
+          <p><i class="fa-solid fa-user mr-1"></i> 250 Sales</p>
+        </div>
+      </div>
+    </div>
+
+     <div class="bg-yellow-50 rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition-transform duration-300">
+      <img class="w-full h-56 object-cover" src="images/Orange And White Modern How To YouTube Thumbnail.png" alt="Af-Soomaali Course">
+      <div class="p-6">
+        <!-- Course Title & Rating -->
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="font-bold text-xl text-gray-800">Science and <br> C.bulashada</h2>
+          <div class="text-yellow-500 text-sm">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+        </div>
+
+        <!-- Price -->
+        <h3 class="font-semibold text-yellow-600 text-lg mb-4">$20</h3>
+        <hr class="border-gray-300 mb-4">
+
+        <!-- Course Info -->
+        <div class="flex items-center justify-between text-gray-700 text-sm">
+          <p><i class="fa-regular fa-clock mr-1"></i> 22hr 30min</p>
+          <p><i class="fa-solid fa-book mr-1"></i> 34 Courses</p>
+          <p><i class="fa-solid fa-user mr-1"></i> 250 Sales</p>
+        </div>
+      </div>
+    </div>
+
+     <div class="bg-yellow-50 rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition-transform duration-300">
+      <img class="w-full h-56 object-cover" src="images/Teal Yellow Modern Boost Your Energy Tips YouTube Thumbnail.png" alt="Af-Soomaali Course">
+      <div class="p-6">
+        <!-- Course Title & Rating -->
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="font-bold text-xl text-gray-800">Mathematics</h2>
+          <div class="text-yellow-500 text-sm">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+        </div>
+
+        <!-- Price -->
+        <h3 class="font-semibold text-yellow-600 text-lg mb-4">$10.77</h3>
+        <hr class="border-gray-300 mb-4">
+
+        <!-- Course Info -->
+        <div class="flex items-center justify-between text-gray-700 text-sm">
+          <p><i class="fa-regular fa-clock mr-1"></i> 22hr 30min</p>
+          <p><i class="fa-solid fa-book mr-1"></i> 34 Courses</p>
+          <p><i class="fa-solid fa-user mr-1"></i> 250 Sales</p>
+        </div>
+      </div>
+    </div>
+
+     <div class="bg-yellow-50 rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition-transform duration-300">
+      <img class="w-full h-56 object-cover" src="images/Orange Bold Aesthetic Reading Vlog Youtube Thumbnail.png" alt="Af-Soomaali Course">
+      <div class="p-6">
+        <!-- Course Title & Rating -->
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="font-bold text-xl text-gray-800">Far-Qurin</h2>
+          <div class="text-yellow-500 text-sm">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+        </div>
+
+        <!-- Price -->
+        <h3 class="font-semibold text-yellow-600 text-lg mb-4">$99.5</h3>
+        <hr class="border-gray-300 mb-4">
+
+        <!-- Course Info -->
+        <div class="flex items-center justify-between text-gray-700 text-sm">
+          <p><i class="fa-regular fa-clock mr-1"></i> 22hr 30min</p>
+          <p><i class="fa-solid fa-book mr-1"></i> 34 Courses</p>
+          <p><i class="fa-solid fa-user mr-1"></i> 250 Sales</p>
+        </div>
+      </div>
+    </div>
+
+     <div class="bg-yellow-50  rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition-transform duration-300">
+      <img class="w-full h-56 object-cover" src="images/Red Bold Finance YouTube Thumbnail.png" alt="Af-Soomaali Course">
+      <div class="p-6">
+        <!-- Course Title & Rating -->
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="font-bold text-xl text-gray-800">Carabi iyo <br> Tarbiyo</h2>
+          <div class="text-yellow-500 text-sm">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star-half-stroke"></i>
+          </div>
+        </div>
+
+        <!-- Price -->
+        <h3 class="font-semibold text-yellow-600 text-lg mb-4">$80</h3>
+        <hr class="border-gray-300 mb-4">
+
+        <!-- Course Info -->
+        <div class="flex items-center justify-between text-gray-700 text-sm">
+          <p><i class="fa-regular fa-clock mr-1"></i> 22hr 30min</p>
+          <p><i class="fa-solid fa-book mr-1"></i> 34 Courses</p>
+          <p><i class="fa-solid fa-user mr-1"></i> 250 Sales</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+                 <!-- our teachrers  -->
+                  <section id="teachers">
+                    <h1 class="font-bold text-3xl text-center text-gray-800 mb-12">Our Teachers</h1>
+
+                    <!-- Scrollable Image Carousel -->
+<div class="flex overflow-x-auto snap-x snap-mandatory scroll-smooth space-x-6 p-6 bg-white rounded-xl shadow-inner">
+  <!-- Image 1 -->
+  <div class="snap-center shrink-0 w-72 sm:w-80 md:w-96 rounded-2xl overflow-hidden">
+    <img src="images/teacher 1.jpg" alt="Image 1" class="w-full h-48 sm:h-56 md:h-64 object-cover rounded-2xl shadow-md">
+  </div>
+
+  <!-- Image 2 -->
+  <div class="snap-center shrink-0 w-72 sm:w-80 md:w-96 rounded-2xl overflow-hidden">
+    <img src="images/teacher2.jpg" alt="Image 2" class="w-full h-48 sm:h-56 md:h-64 object-cover rounded-2xl shadow-md">
+  </div>
+
+  <!-- Image 3 -->
+  <div class="snap-center shrink-0 w-72 sm:w-80 md:w-96 rounded-2xl overflow-hidden">
+    <img src="images/teacher 3.jpg" alt="Image 3" class="w-full h-48 sm:h-56 md:h-64 object-cover rounded-2xl shadow-md">
+  </div>
+
+  <!-- Image 4 -->
+  <div class="snap-center shrink-0 w-72 sm:w-80 md:w-96 rounded-2xl overflow-hidden">
+    <img src="images/teacher 4.jpg" alt="Image 4" class="w-full h-48 sm:h-56 md:h-64 object-cover rounded-2xl shadow-md">
+  </div>
+
+  <!-- Image 5 -->
+  <div class="snap-center shrink-0 w-72 sm:w-80 md:w-96 rounded-2xl overflow-hidden">
+    <img src="images/teacher 5.jpg" alt="Image 5" class="w-full h-48 sm:h-56 md:h-64 object-cover rounded-2xl shadow-md">
+  </div>
+
+  <!-- Image 6 -->
+  <div class="snap-center shrink-0 w-72 sm:w-80 md:w-96 rounded-2xl overflow-hidden">
+    <img src="images/teacher 6.jpg" alt="Image 6" class="w-full h-48 sm:h-56 md:h-64 object-cover rounded-2xl shadow-md">
+  </div>
+</div>
+
+                  </section>
+
+
+
+                  <!-- managers of kaah school  -->
+                   <!-- <section id="managers">
+                    <h1 class="font-bold text-3xl text-center mt-10 text-gray-800">Our managers</h1>
+                    <div class="grid grid-cols-5 p-20">
+                      <div>
+                        <img class="w-40 rounded-2xl " src="images/managers 1.jpg" alt="">
+                      </div>
+                      <div>
+                        <img class="w-40 rounded-2xl" src="images/manager 7.jpg" alt="">
+                      </div>
+                      <div>
+                        <img class="w-40 rounded-2xl" src="images/manager 8.jpg" alt="">
+                      </div>
+                      <div>
+                        <img class="w-40 rounded-2xl" src="images/manager 9.jpg" alt="">
+                      </div>
+                      <div>
+                        <img class="w-40 rounded-2xl" src="images/manager 3.jpg" alt="">
+                      </div>
+                    </div>
+                   </section> -->
+
+                   <section id="managers" class="py-12 bg-gray-50">
+  <h1 class="font-bold text-3xl text-center text-gray-800 mb-10">
+    Our Managers
+  </h1>
+
+  <div class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 justify-items-center px-6">
+    <div class="text-center">
+      <img class="w-40 h-40 object-cover rounded-2xl shadow-md hover:scale-105 transition-transform duration-300" src="images/managers 1.jpg" alt="Manager 1">
+      <h2 class="mt-3 font-semibold text-gray-700">Manager 1</h2>
+    </div>
+
+    <div class="text-center">
+      <img class="w-40 h-40 object-cover rounded-2xl shadow-md hover:scale-105 transition-transform duration-300" src="images/manager 7.jpg" alt="Manager 2">
+      <h2 class="mt-3 font-semibold text-gray-700">Manager 2</h2>
+    </div>
+
+    <div class="text-center">
+      <img class="w-40 h-40 object-cover rounded-2xl shadow-md hover:scale-105 transition-transform duration-300" src="images/manager 8.jpg" alt="Manager 3">
+      <h2 class="mt-3 font-semibold text-gray-700">Manager 3</h2>
+    </div>
+
+    <div class="text-center">
+      <img class="w-40 h-40 object-cover rounded-2xl shadow-md hover:scale-105 transition-transform duration-300" src="images/manager 9.jpg" alt="Manager 4">
+      <h2 class="mt-3 font-semibold text-gray-700">Manager 4</h2>
+    </div>
+
+    <div class="text-center">
+      <img class="w-40 h-40 object-cover rounded-2xl shadow-md hover:scale-105 transition-transform duration-300" src="images/manager 3.jpg" alt="Manager 5">
+      <h2 class="mt-3 font-semibold text-gray-700">Manager 5</h2>
+    </div>
+  </div>
+</section>
+
+
+<!-- contact  -->
+ <!-- <section id="contact">
+ <div class="flex gap-7 mt-12 p-30">
+
+   <div>
+    <img class="w-70 rounded-xl" src="images/about.jpg" alt="">
+    <div class="flex gap-3">
+      <i class="fa-solid fa-phone"></i>
+      <h4>+252 618197575</h4>
+    </div>  
+    <div>
+      <i class="fa-solid fa-envelope"></i>
+      <h4>kaahschool@gmail.com</h4>
+    </div> 
+    <div>
+      <i class="fa-solid fa-location-dot"></i>
+      <h3>koonfur galbeed soomaliya (KGS),Ceelasha , laybeeriya</h3>
+    </div> 
+  </div>
+
+  <div>
+    <h1>contact us </h1>
+    <p>Any question or remarks? Let us know!</p>
+    <form>
+      <input type="text" placeholder="Enter your name"> <br>
+      <input type="email" placeholder="Enter your E-mail"> <br>
+      <textarea name="" placeholder="type your messagge here" rows="10" cols="80" id=""></textarea> <br>
+    </form>
+  </div>
+ </div>
+ </section> -->
+
+ <section id="contact" class="bg-gray-50 py-16 px-6 md:px-16 lg:px-24">
+  <div class="flex flex-col md:flex-row gap-12 md:gap-16">
+
+    <!-- Left Info Section -->
+    <div class="md:w-1/2 flex flex-col gap-6">
+      <img class="w-full max-w-md rounded-xl shadow-md" src="images/contact us.jpg" alt="Kaah School Contact">
+
+      <!-- Phone -->
+      <div class="flex items-center gap-3 text-gray-700 text-lg">
+        <i class="fa-solid fa-phone text-yellow-600"></i>
+        <h4>+252 618197575</h4>
+      </div>
+
+      <!-- Email -->
+      <div class="flex items-center gap-3 text-gray-700 text-lg">
+        <i class="fa-solid fa-envelope text-yellow-600"></i>
+        <h4>kaahschool@gmail.com</h4>
+      </div>
+
+      <!-- Location -->
+      <div class="flex items-start gap-3 text-gray-700 text-lg">
+        <i class="fa-solid fa-location-dot text-yellow-600 mt-1"></i>
+        <h4>Koonfur Galbeed Soomaaliya (KGS), Ceelasha, Laybeeriya</h4>
+      </div>
+    </div>
+
+    <!-- Right Form Section -->
+    <div class="md:w-1/2 flex flex-col gap-4">
+      <h1 class="font-bold text-3xl text-gray-800">Contact Us</h1>
+      <p class="text-gray-700">Any questions or remarks? Let us know!</p>
+
+      <form class="flex flex-col gap-4">
+        <input type="text" placeholder="Enter your name" class="border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-yellow-500">
+        <input type="email" placeholder="Enter your E-mail" class="border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-yellow-500">
+        <textarea placeholder="Type your message here" rows="6" class="border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-yellow-500"></textarea>
+        <button type="submit" class="bg-yellow-600 text-white font-bold py-3 rounded-lg hover:bg-yellow-700 transition duration-300">
+          Send Message
+        </button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- footer -->
+ <footer class="bg-gray-800 text-gray-200 py-12 px-6 md:px-16 lg:px-24">
+  <div class="flex flex-col md:flex-row justify-between gap-10">
+
+    <!-- About -->
+    <div class="md:w-1/3">
+      <h2 class="font-bold text-xl text-yellow-500 mb-4">Kaah School</h2>
+      <p class="text-gray-300">
+        Kaah Primary and Secondary School waa iskuul hormuud ah oo bixiya waxbarasho tayo leh,
+        macallimiin khibrad leh, iyo jawi ammaan ah oo dhiirrigeliya guusha ardayda.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="md:w-1/3">
+      <h2 class="font-bold text-xl text-yellow-500 mb-4">Quick Links</h2>
+      <ul class="space-y-2">
+        <li><a href="#about" class="hover:text-yellow-500 transition">About Us</a></li>
+        <li><a href="#courses" class="hover:text-yellow-500 transition">Courses</a></li>
+        <li><a href="#managers" class="hover:text-yellow-500 transition">Managers</a></li>
+        <li><a href="#contact" class="hover:text-yellow-500 transition">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="md:w-1/3">
+      <h2 class="font-bold text-xl text-yellow-500 mb-4">Contact Us</h2>
+      <p class="flex items-center gap-2"><i class="fa-solid fa-phone text-yellow-500"></i> +252 618197575</p>
+      <p class="flex items-center gap-2 mt-2"><i class="fa-solid fa-envelope text-yellow-500"></i> kaahschool@gmail.com</p>
+      <p class="flex items-start gap-2 mt-2"><i class="fa-solid fa-location-dot text-yellow-500 mt-1"></i> Koonfur Galbeed Soomaaliya (KGS), Ceelasha, Laybeeriya</p>
+    </div>
+
+  </div>
+
+  <hr class="my-8 border-gray-700">
+
+  <!-- Footer Bottom -->
+  <div class="text-center text-gray-400 text-sm">
+    &copy; 2025 Kaah School. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
